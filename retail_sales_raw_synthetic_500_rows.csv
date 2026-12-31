@@ -1,0 +1,501 @@
+﻿Order ID,Order Date,Customer Name,City,State,Product Name,Category,Quantity,Unit Price,Discount Pct,Payment Method,Order Status
+ORD-2025-0001,06-05-2025,Karan Mehta,Kanpur,Uttar Pradesh,Headphones,Electronics,2,1617.91,0,,Delivered
+ORD-2025-0002,17-02-2025,Aarav Sharma,Pune,Maharashtra,Wireless Mouse,Electronics,2,605.43,15,Net Banking,Delivered
+ORD-2025-0003,18-08-2025,Deepak Tiwari,Hyderabad,Telangana,Cooking Oil 1L,Groceries,5,151.58,0,Credit Card,Cancelled
+ORD-2025-0004,21-04-2025,Priya Verma,New Delhi,Delhi,Water Bottle,Home & Kitchen,3,353.42,10,Debit Card,Delivered
+ORD-2025-0005,02-10-2025,Priya Verma,Bhopal,Madhya Pradesh,USB Drive,Electronics,1,654.82,10,Net Banking,Delivered
+ORD-2025-0006,24-01-2025,Riya Jain,Gurugram,Haryana,Men's Shirt,Clothing,2,1007.4,0,Credit Card,Delivered
+ORD-2025-0007,22-11-2025,Neha Gupta,Mumbai,Maharashtra,Bedsheet,Home & Kitchen,3,906.02,5,Debit Card,Delivered
+ORD-2025-0008,25-08-2025,Isha Roy,Gaya,Bihar,Women's Kurta,Clothing,4,1132.43,20,Net Banking,Delivered
+ORD-2025-0009,17-01-2025,Neha Gupta,New Delhi,Delhi,Keyboard,Electronics,3,940.89,0,Net Banking,Delivered
+ORD-2025-0010,26-11-2025,Neha Gupta,Jaipur,Rajasthan,Pulses 1kg,Groceries,4,130.5,0,Net Banking,Returned
+ORD-2025-0011,05-07-2025,Vikas Pandey,Bhopal,Madhya Pradesh,Pulses 1kg,Groceries,2,173.86,0,Cash,Delivered
+ORD-2025-0012,18-11-2025,Pooja Das,Varanasi,Uttar Pradesh,Keyboard,Electronics,2,1070.87,10,UPI,Cancelled
+ORD-2025-0013,11-10-2025,Karan Mehta,Mumbai,Maharashtra,Tea 500g,Groceries,1,304.67,0,Net Banking,Delivered
+ORD-2025-0014,11-08-2025,Sanjay Kumar,New Delhi,Delhi,Headphones,Electronics,2,1815.85,20,Debit Card,Returned
+ORD-2025-0015,24-11-2025,Sneha Patel,Gaya,Bihar,Headphones,Electronics,5,1913.65,0,Credit Card,Returned
+ORD-2025-0016,08-09-2025,Sanjay Kumar,Bengaluru,Karnataka,Headphones,Electronics,1,1600.48,5,Debit Card,Delivered
+ORD-2025-0017,13-02-2025,Deepak Tiwari,Varanasi,Uttar Pradesh,Men's Shirt,Clothing,4,1020.91,15,Credit Card,Delivered
+ORD-2025-0018,28-09-2025,,Chennai,Tamil Nadu,Jeans,Clothing,5,1595.96,0,Net Banking,Delivered
+ORD-2025-0019,13-08-2025,Neha Gupta, INDORE ,Madhya Pradesh,Tea 500g,Groceries,5,282.25,0,UPI,Delivered
+ORD-2025-0020,04-01-2025,Neha Gupta,Ballia,Uttar Pradesh,Women's Kurta,Clothing,1,1316.2,0,UPI,Delivered
+ORD-2025-0021,23-05-2025,Isha Roy,New Delhi,Delhi,Keyboard,Electronics,4,878.73,0,Net Banking,Returned
+ORD-2025-0022,28-07-2025,Rohit Kumar,Chennai,Tamil Nadu,T-Shirt,Clothing,2,440.62,20,Debit Card,Cancelled
+ORD-2025-0023,11-12-2025,Sneha Patel,Pune,Maharashtra,Rice 5kg,Groceries,1,392.05,20,UPI,Delivered
+ORD-2025-0024,13-03-2025,Neha Gupta,Jaipur,Rajasthan,T-Shirt,Clothing,4,456.2,10,UPI,Cancelled
+ORD-2025-0025,30-11-2025,Sanjay Kumar,Hyderabad,Telangana,Wireless Mouse,Electronics,5,742.7,0,Credit Card,Delivered
+ORD-2025-0026,20-04-2025,Rohit Kumar,Pune,Maharashtra,Pulses 1kg,Groceries,4,169.05,0,UPI,Cancelled
+ORD-2025-0027,05-08-2025,Rahul Singh,Bhopal,Madhya Pradesh,Tea 500g,Groceries,5,302.86,10,Credit Card,Delivered
+ORD-2025-0028,10-06-2025,Vikas Pandey,Jaipur,Rajasthan,Wireless Mouse,Electronics,1,563.91,10,Net Banking,Delivered
+ORD-2025-0029,05-02-2025,Rohit Kumar,Varanasi,Uttar Pradesh,Keyboard,Electronics,5,830.1,0,UPI,Returned
+ORD-2025-0030,03-08-2025,Sanjay Kumar,Jodhpur,Rajasthan,Wireless Mouse,Electronics,5,681.09,5,Debit Card,Delivered
+ORD-2025-0031,22-07-2025,Ananya Mishra,New Delhi,Delhi,Jeans,Clothing,2,1735.06,5,Debit Card,Delivered
+ORD-2025-0032,07-02-2025,Rahul Singh,Ballia,Uttar Pradesh,Rice 5kg,Groceries,5,416.07,5,Debit Card,Delivered
+ORD-2025-0033,22-03-2025,Amit Yadav,Jodhpur,Rajasthan,Cookware Set,Home & Kitchen,4,2510.84,20,Net Banking,Returned
+ORD-2025-0034,10-03-2025,Isha Roy,Ballia,Uttar Pradesh,Mixer Grinder,Home & Kitchen,3,2581.27,0,Net Banking,Delivered
+ORD-2025-0035,25-06-2025,Vikas Pandey,Bhopal,Madhya Pradesh,Water Bottle,Home & Kitchen,2,435.16,5,Cash,Delivered
+ORD-2025-0036,22-05-2025,Karan Mehta,Varanasi,Uttar Pradesh,USB Drive,Electronics,1,468.18,0,Debit Card,Delivered
+ORD-2025-0037,27-02-2025,Sanjay Kumar,Kolkata,West Bengal,Rice 5kg,Groceries,1,531.35,20,Credit Card,Returned
+ORD-2025-0038,09-08-2025,Sanjay Kumar,Varanasi,Uttar Pradesh,Water Bottle,Home & Kitchen,2,344.99,5,UPI,Delivered
+ORD-2025-0039,01-07-2025,Pooja Das,Jaipur,Rajasthan,Men's Shirt,Clothing,5,1042.34,10,Credit Card,Delivered
+ORD-2025-0040,13-01-2025,Deepak Tiwari,Gaya,Bihar,T-Shirt,Clothing,2,552.79,5,Cash,Delivered
+ORD-2025-0041,15-07-2025,Neha Gupta,Bhopal,Madhya Pradesh,Men's Shirt,Clothing,1,1034.31,0,Cash,Delivered
+ORD-2025-0042,13-01-2025,Riya Jain,Indore,Madhya Pradesh,Women's Kurta,Clothing,2,1186.37,5,UPI,Delivered
+ORD-2025-0043,15-01-2025,Rahul Singh,Gurugram,Haryana,Tea 500g,Groceries,1,323.95,5,Net Banking,Delivered
+ORD-2025-0044,26-06-2025,Priya Verma,Varanasi,Uttar Pradesh,USB Drive,Electronics,3,551.51,15,Cash,Returned
+ORD-2025-0045,29-12-2025,Karan Mehta,Jaipur,Rajasthan,Mixer Grinder,Home & Kitchen,4,2465.87,15,Credit Card,Delivered
+ORD-2025-0046,16-11-2025,Isha Roy,Pune,Maharashtra,Headphones,Electronics,3,1947.93,0,Debit Card,Returned
+ORD-2025-0047,26-07-2025,Rohit Kumar,Indore,Madhya Pradesh,Tea 500g,Groceries,3,292.33,0,Cash,Delivered
+ORD-2025-0048,05-06-2025,Pooja Das,Indore,Madhya Pradesh,Rice 5kg,Groceries,3,415.6,15,Debit Card,Cancelled
+ORD-2025-0049,19-09-2025,Rahul Singh,Kolkata,West Bengal,Cooking Oil 1L,Groceries,4,180.45,20,UPI,Delivered
+ORD-2025-0050,01-05-2025,Rahul Singh,Bengaluru,Karnataka,Mixer Grinder,Home & Kitchen,3,2692.08,0,UPI,Delivered
+ORD-2025-0051,22-08-2025,Neha Gupta,Jodhpur,Rajasthan,Rice 5kg,Groceries,4,522.07,15,Cash,Cancelled
+ORD-2025-0052,02-12-2025,Deepak Tiwari,Mumbai,Maharashtra,Women's Kurta,Clothing,1,1393.75,0,Cash,Delivered
+ORD-2025-0053,13-10-2025,Ananya Mishra,Gaya,Bihar,Rice 5kg,Groceries,2,527.0,0,Credit Card,Cancelled
+ORD-2025-0054,10-11-2025,Ananya Mishra,Bengaluru,Karnataka,Bedsheet,Home & Kitchen,5,998.36,15,Credit Card,Cancelled
+ORD-2025-0055,23-11-2025,Ananya Mishra,Kolkata,West Bengal,Water Bottle,Home & Kitchen,3,446.1,15,Credit Card,Delivered
+ORD-2025-0056,01-05-2025,Priya Verma,Kolkata,West Bengal,Headphones,Electronics,3,1741.58,15,Credit Card,Delivered
+ORD-2025-0057,28-12-2025,Sneha Patel,Jodhpur,Rajasthan,Cooking Oil 1L,Groceries,2,139.6,10,Net Banking,Cancelled
+ORD-2025-0058,04-08-2025,Isha Roy,Pune,Maharashtra,Keyboard,Electronics,4,1108.36,15,UPI,Returned
+ORD-2025-0059,30-06-2025,Vikas Pandey,Mumbai,Maharashtra,Rice 5kg,Groceries,3,501.17,10,Net Banking,Returned
+ORD-2025-0060,20-05-2025,Sneha Patel,Jodhpur,Rajasthan,Cooking Oil 1L,Groceries,4,163.2,10,Cash,Delivered
+ORD-2025-0061,21-07-2025,Priya Verma,Kolkata,West Bengal,Men's Shirt,Clothing,5,941.74,0,Cash,Delivered
+ORD-2025-0062,14-05-2025,Sneha Patel,Kolkata,West Bengal,Men's Shirt,Clothing,4,867.15,10,Debit Card,Cancelled
+ORD-2025-0063,11-02-2025,Aarav Sharma,Bhopal,Madhya Pradesh,Tea 500g,Groceries,4,239.9,15,Debit Card,Delivered
+ORD-2025-0064,07-05-2025,Rahul Singh,Lucknow,Uttar Pradesh,Wireless Mouse,Electronics,2,743.42,15,Credit Card,Delivered
+ORD-2025-0065,27-08-2025,Pooja Das,Chennai,Tamil Nadu,Keyboard,Electronics,3,1062.49,0,Net Banking,Delivered
+ORD-2025-0066,24-10-2025,Karan Mehta,Gaya,Bihar,Mixer Grinder,Home & Kitchen,1,3406.65,15,Cash,Cancelled
+ORD-2025-0067,22-02-2025,Deepak Tiwari,Jaipur,Rajasthan,Keyboard,Electronics,3,1090.22,15,UPI,Returned
+ORD-2025-0068,05-12-2025,Sneha Patel,Varanasi,Uttar Pradesh,Bedsheet,Home & Kitchen,3,873.26,20,UPI,Cancelled
+ORD-2025-0069,05-07-2025,Rahul Singh,Chennai,Tamil Nadu,USB Drive,Electronics,4,603.66,10,Net Banking,Delivered
+ORD-2025-0070,12-08-2025,Riya Jain,Hyderabad,Telangana,Pulses 1kg,Groceries,5,136.87,0,UPI,Delivered
+ORD-2025-0071,19-10-2025,Aarav Sharma,Kolkata,West Bengal,T-Shirt,Clothing,5,540.85,5,Cash,Delivered
+ORD-2025-0072,01-07-2025,Isha Roy,Gaya,Bihar,Cooking Oil 1L,Groceries,3,155.06,15,Debit Card,Returned
+ORD-2025-0073,04-05-2025,Isha Roy,Ballia,Uttar Pradesh,Men's Shirt,Clothing,4,917.88,0,Cash,Cancelled
+ORD-2025-0074,31-05-2025,Amit Yadav,Kolkata,West Bengal,Wireless Mouse,Electronics,2,644.5,0,Net Banking,Delivered
+ORD-2025-0075,09-10-2025,Amit Yadav,Chennai,Tamil Nadu,Bedsheet,Home & Kitchen,3,972.16,10,Debit Card,Delivered
+ORD-2025-0076,11-06-2025,Rahul Singh,Jodhpur,Rajasthan,Keyboard,Electronics,1,1054.51,20,Credit Card,Delivered
+ORD-2025-0077,21-02-2025,Rahul Singh,Chennai,Tamil Nadu,Cookware Set,Home & Kitchen,2,2097.16,5,Debit Card,Delivered
+ORD-2025-0078,24-01-2025,Rahul Singh,Hyderabad,Telangana,Jeans,Clothing,1,1668.84,20,Cash,Delivered
+ORD-2025-0079,03-09-2025,Amit Yadav,Ballia,Uttar Pradesh,Bedsheet,Home & Kitchen,4,968.28,0,Cash,Delivered
+ORD-2025-0080,07-02-2025,Rahul Singh,Lucknow,Uttar Pradesh,Pulses 1kg,Groceries,5,155.19,0,Credit Card,Returned
+ORD-2025-0081,02-03-2025,Pooja Das,Indore,Madhya Pradesh,Keyboard,Electronics,5,1061.68,15,Net Banking,Delivered
+ORD-2025-0082,15-08-2025,Amit Yadav,Bengaluru,Karnataka,Pulses 1kg,Groceries,3,166.9,10,Net Banking,Returned
+ORD-2025-0083,17-11-2025,Rahul Singh,Varanasi,Uttar Pradesh,Keyboard,Electronics,2,895.49,0,Credit Card,Delivered
+ORD-2025-0084,02-01-2025,Ananya Mishra,Hyderabad,Telangana,Keyboard,Electronics,4,957.29,15,Debit Card,Delivered
+ORD-2025-0085,26-12-2025,Sanjay Kumar,Jodhpur,Rajasthan,Cookware Set,Home & Kitchen,4,1923.93,0,Debit Card,Returned
+ORD-2025-0086,06-10-2025,Riya Jain,Jaipur,Rajasthan,Rice 5kg,Groceries,2,484.5,5,Credit Card,Delivered
+ORD-2025-0087,01-11-2025,Priya Verma, VARANASI ,Uttar Pradesh,Jeans,Clothing,5,1874.7,10,Cash,Delivered
+ORD-2025-0088,13-08-2025,Isha Roy,Mumbai,Maharashtra,Bedsheet,Home & Kitchen,1,1058.25,10,Debit Card,Returned
+ORD-2025-0089,28-04-2025,Deepak Tiwari,Bhopal,Madhya Pradesh,Wireless Mouse,Electronics,5,686.07,0,Debit Card,Returned
+ORD-2025-0090,23-09-2025,Pooja Das,Varanasi,Uttar Pradesh,T-Shirt,Clothing,4,584.14,0,Cash,Cancelled
+ORD-2025-0091,29-07-2025,Riya Jain,Lucknow,Uttar Pradesh,Tea 500g,Groceries,3,269.46,0,Credit Card,Delivered
+ORD-2025-0092,06-12-2025,Aarav Sharma,Pune,Maharashtra,Tea 500g,Groceries,4,317.73,15,Cash,Delivered
+ORD-2025-0093,01-03-2025,Karan Mehta,New Delhi,Delhi,Cookware Set,Home & Kitchen,4,2534.83,0,Net Banking,Cancelled
+ORD-2025-0094,23-09-2025,Karan Mehta,Pune,Maharashtra,Keyboard,Electronics,3,1014.53,10,Cash,Delivered
+ORD-2025-0095,28-05-2025,Priya Verma,Jaipur,Rajasthan,Water Bottle,Home & Kitchen,4,462.16,10,UPI,Returned
+ORD-2025-0096,10-10-2025,Neha Gupta,Jodhpur,Rajasthan,Jeans,Clothing,1,1668.22,0,UPI,Cancelled
+ORD-2025-0097,30-05-2025,Riya Jain,Kanpur,Uttar Pradesh,T-Shirt,Clothing,5,547.35,10,Cash,Cancelled
+ORD-2025-0098,16-07-2025,Isha Roy,Jodhpur,Rajasthan,Cooking Oil 1L,Groceries,2,187.62,15,Credit Card,Delivered
+ORD-2025-0099,17-09-2025,Isha Roy,Bhopal,Madhya Pradesh,Tea 500g,Groceries,3,318.41,5,Debit Card,Returned
+ORD-2025-0100,03-10-2025,,Chennai,Tamil Nadu,T-Shirt,Clothing,4,484.43,15,Net Banking,Cancelled
+ORD-2025-0101,24-12-2025,Riya Jain,Kolkata,West Bengal,Water Bottle,Home & Kitchen,2,419.0,0,Cash,Delivered
+ORD-2025-0102,17-07-2025,Rahul Singh,New Delhi,Delhi,Pulses 1kg,Groceries,2,148.39,0,Net Banking,Returned
+ORD-2025-0103,21-02-2025,Isha Roy,New Delhi,Delhi,USB Drive,Electronics,5,642.76,0,Credit Card,Cancelled
+ORD-2025-0104,16-05-2025,Karan Mehta,Patna,Bihar,USB Drive,Electronics,3,587.48,10,UPI,Delivered
+ORD-2025-0105,17-11-2025,Pooja Das,Hyderabad,Telangana,Tea 500g,Groceries,4,323.49,0,UPI,Delivered
+ORD-2025-0106,11-08-2025,Riya Jain,Indore,Madhya Pradesh,Men's Shirt,Clothing,1,1003.4,20,UPI,Cancelled
+ORD-2025-0107,24-01-2025,Sneha Patel,Gaya,Bihar,Mixer Grinder,Home & Kitchen,3,3271.96,5,Debit Card,Cancelled
+ORD-2025-0108,17-10-2025,Pooja Das,Patna,Bihar,T-Shirt,Clothing,2,453.84,0,Cash,Returned
+ORD-2025-0109,29-04-2025,Amit Yadav,Jodhpur,Rajasthan,Cooking Oil 1L,Groceries,4,171.72,10,UPI,Cancelled
+ORD-2025-0110,15-08-2025,Karan Mehta,Indore,Madhya Pradesh,Men's Shirt,Clothing,3,1074.91,5,Cash,Delivered
+ORD-2025-0111,16-07-2025,Pooja Das,Kolkata,West Bengal,Water Bottle,Home & Kitchen,4,354.04,10,Debit Card,Returned
+ORD-2025-0112,04-12-2025,Riya Jain,Indore,Madhya Pradesh,Mixer Grinder,Home & Kitchen,4,2742.65,15,UPI,Returned
+ORD-2025-0113,07-11-2025,Pooja Das,Chennai,Tamil Nadu,Water Bottle,Home & Kitchen,3,369.73,0,Debit Card,Delivered
+ORD-2025-0114,14-08-2025,Rahul Singh,Kanpur,Uttar Pradesh,Headphones,Electronics,1,1895.13,20,UPI,Delivered
+ORD-2025-0115,13-04-2025,Vikas Pandey,New Delhi,Delhi,Cooking Oil 1L,Groceries,2,180.04,5,Net Banking,Delivered
+ORD-2025-0116,01-06-2025,Priya Verma,Gaya,Bihar,Bedsheet,Home & Kitchen,3,1130.35,10,Credit Card,Delivered
+ORD-2025-0117,22-07-2025,Ananya Mishra,Mumbai,Maharashtra,Mixer Grinder,Home & Kitchen,1,2732.48,0,Debit Card,Delivered
+ORD-2025-0118,12-12-2025,Sanjay Kumar,Mumbai,Maharashtra,Mixer Grinder,Home & Kitchen,2,2942.53,15,Net Banking,Delivered
+ORD-2025-0119,25-12-2025,,Jodhpur,Rajasthan,USB Drive,Electronics,3,592.48,0,UPI,Delivered
+ORD-2025-0120,19-02-2025,Rohit Kumar,Indore,Madhya Pradesh,Rice 5kg,Groceries,2,522.24,0,Cash,Delivered
+ORD-2025-0120,01-08-2025,Rohit Kumar,Hyderabad,Telangana,Cooking Oil 1L,Groceries,1,182.69,15,Debit Card,Delivered
+ORD-2025-0122,16-08-2025,Karan Mehta,Gurugram,Haryana,T-Shirt,Clothing,2,573.55,0,Debit Card,Returned
+ORD-2025-0123,22-05-2025,Priya Verma,Gurugram,Haryana,USB Drive,Electronics,2,653.88,10,,Returned
+ORD-2025-0124,05-05-2025,Priya Verma,Ballia,Uttar Pradesh,Headphones,Electronics,2,2025.8,0,Net Banking,Delivered
+ORD-2025-0125,17-03-2025,Rahul Singh,Jaipur,Rajasthan,Jeans,Clothing,5,1360.74,0,Net Banking,Delivered
+ORD-2025-0126,09-03-2025,Pooja Das,Gaya,Bihar,Wireless Mouse,Electronics,1,634.0,0,Debit Card,Delivered
+ORD-2025-0127,06-03-2025,Priya Verma,Gaya,Bihar,Mixer Grinder,Home & Kitchen,4,2997.94,20,Cash,Cancelled
+ORD-2025-0128,15-09-2025,Isha Roy,Gurugram,Haryana,USB Drive,Electronics,2,649.49,0,Net Banking,Delivered
+ORD-2025-0129,03-09-2025,Ananya Mishra,Kolkata,West Bengal,Wireless Mouse,Electronics,4,649.48,0,Cash,Delivered
+ORD-2025-0130,03-02-2025,Pooja Das,Lucknow,Uttar Pradesh,Water Bottle,Home & Kitchen,2,377.56,20,Net Banking,Delivered
+ORD-2025-0131,16-09-2025,Priya Verma,Mumbai,Maharashtra,Bedsheet,Home & Kitchen,5,999.57,20,Net Banking,Delivered
+ORD-2025-0132,31-07-2025,Rohit Kumar,Pune,Maharashtra,Cooking Oil 1L,Groceries,3,182.34,10,UPI,Delivered
+ORD-2025-0133,11-07-2025,Priya Verma,Pune,Maharashtra,Cookware Set,Home & Kitchen,2,2397.76,10,UPI,Delivered
+ORD-2025-0134,10-07-2025,Vikas Pandey,Lucknow,Uttar Pradesh,Rice 5kg,Groceries,2,470.13,15,Net Banking,Delivered
+ORD-2025-0135,07-12-2025,Aarav Sharma,Kanpur,Uttar Pradesh,Tea 500g,Groceries,4,323.07,20,Debit Card,Returned
+ORD-2025-0136,23-10-2025,Ananya Mishra,Indore,Madhya Pradesh,Mixer Grinder,Home & Kitchen,5,2680.01,20,Credit Card,Delivered
+ORD-2025-0137,23-05-2025,Riya Jain,Gurugram,Haryana,Mixer Grinder,Home & Kitchen,5,2693.62,10,Net Banking,Returned
+ORD-2025-0138,15-01-2025,Sanjay Kumar,Hyderabad,Telangana,Headphones,Electronics,2,1702.16,5,Debit Card,Delivered
+ORD-2025-0139,17-10-2025,Karan Mehta,Ballia,Uttar Pradesh,Women's Kurta,Clothing,4,1048.35,20,UPI,Delivered
+ORD-2025-0140,03-08-2025,Amit Yadav,Bengaluru,Karnataka,T-Shirt,Clothing,4,483.69,5,Debit Card,Returned
+ORD-2025-0141,22-03-2025,Amit Yadav,Lucknow,Uttar Pradesh,Keyboard,Electronics,5,824.05,0,Cash,Cancelled
+ORD-2025-0142,20-05-2025,Sneha Patel,Chennai,Tamil Nadu,Pulses 1kg,Groceries,2,161.56,0,Cash,Delivered
+ORD-2025-0143,24-01-2025,Aarav Sharma,Indore,Madhya Pradesh,Tea 500g,Groceries,2,276.74,15,UPI,Delivered
+ORD-2025-0144,11-05-2025,Ananya Mishra,Indore,Madhya Pradesh,Women's Kurta,Clothing,3,1156.85,0,Cash,Delivered
+ORD-2025-0145,14-09-2025,Priya Verma,Patna,Bihar,Cooking Oil 1L,Groceries,5,182.67,5,Cash,Delivered
+ORD-2025-0146,09-02-2025,Rohit Kumar,Pune,Maharashtra,USB Drive,Electronics,3,578.33,15,Cash,Delivered
+ORD-2025-0147,16-06-2025,Ananya Mishra,Kanpur,Uttar Pradesh,Rice 5kg,Groceries,2,508.71,15,Debit Card,Delivered
+ORD-2025-0148,12-08-2025,Rohit Kumar,Pune,Maharashtra,Keyboard,Electronics,5,940.65,0,Debit Card,Delivered
+ORD-2025-0149,09-02-2025,Vikas Pandey,Jodhpur,Rajasthan,Water Bottle,Home & Kitchen,5,427.58,15,Credit Card,Delivered
+ORD-2025-0150,22-02-2025,Pooja Das,Gurugram,Haryana,Women's Kurta,Clothing,2,1126.57,0,Credit Card,Delivered
+ORD-2025-0151,16-10-2025,Karan Mehta,Gaya,Bihar,Pulses 1kg,Groceries,5,146.03,15,Net Banking,Delivered
+ORD-2025-0152,04-02-2025,Deepak Tiwari,New Delhi,Delhi,T-Shirt,Clothing,4,501.38,5,Debit Card,Returned
+ORD-2025-0153,08-06-2025,Sneha Patel,Varanasi,Uttar Pradesh,Mixer Grinder,Home & Kitchen,4,2922.68,0,Debit Card,Delivered
+ORD-2025-0154,25-10-2025,Sanjay Kumar,Lucknow,Uttar Pradesh,Pulses 1kg,Groceries,5,171.68,20,UPI,Cancelled
+ORD-2025-0155,14-09-2025,Priya Verma,Jaipur,Rajasthan,Bedsheet,Home & Kitchen,2,1184.02,10,Debit Card,Delivered
+ORD-2025-0156,07-05-2025,Vikas Pandey,Bengaluru,Karnataka,Men's Shirt,Clothing,4,1075.96,15,Net Banking,Delivered
+ORD-2025-0157,18-07-2025,Pooja Das,Gurugram,Haryana,Cookware Set,Home & Kitchen,4,2465.22,20,UPI,Delivered
+ORD-2025-0158,13-10-2025,Riya Jain,Lucknow,Uttar Pradesh,Mixer Grinder,Home & Kitchen,4,2752.46,20,Net Banking,Delivered
+ORD-2025-0159,29-06-2025,Karan Mehta,New Delhi,Delhi,Keyboard,Electronics,3,1129.26,20,Cash,Delivered
+ORD-2025-0160,26-11-2025,Isha Roy,Lucknow,Uttar Pradesh,Bedsheet,Home & Kitchen,3,1133.48,20,Net Banking,Delivered
+ORD-2025-0161,05-07-2025,Sneha Patel,Pune,Maharashtra,Mixer Grinder,Home & Kitchen,3,2647.05,0,Cash,Delivered
+ORD-2025-0162,09-02-2025,Vikas Pandey,Jodhpur,Rajasthan,Women's Kurta,Clothing,3,1373.51,0,Net Banking,Returned
+ORD-2025-0163,02-11-2025,Riya Jain,Varanasi,Uttar Pradesh,Water Bottle,Home & Kitchen,4,360.69,0,Net Banking,Delivered
+ORD-2025-0164,06-07-2025,Amit Yadav,Kolkata,West Bengal,USB Drive,Electronics,2,654.15,15,Cash,Delivered
+ORD-2025-0165,29-08-2025,Ananya Mishra,Hyderabad,Telangana,Jeans,Clothing,2,1565.01,15,Cash,Delivered
+ORD-2025-0166,13-04-2025,Aarav Sharma,Mumbai,Maharashtra,Cooking Oil 1L,Groceries,5,143.75,5,Cash,Delivered
+ORD-2025-0167,26-05-2025,Ananya Mishra,Hyderabad,Telangana,Wireless Mouse,Electronics,1,726.11,5,Net Banking,Delivered
+ORD-2025-0168,19-08-2025,Aarav Sharma,Pune,Maharashtra,Keyboard,Electronics,3,1116.88,10,Cash,Returned
+ORD-2025-0169,11-02-2025,Sanjay Kumar,Gurugram,Haryana,T-Shirt,Clothing,3,463.37,5,UPI,Delivered
+ORD-2025-0170,27-05-2025,Deepak Tiwari,Patna,Bihar,Men's Shirt,Clothing,4,983.17,0,Cash,Cancelled
+ORD-2025-0171,12-05-2025,Isha Roy,Ballia,Uttar Pradesh,Wireless Mouse,Electronics,2,742.45,15,Net Banking,Returned
+ORD-2025-0172,02-05-2025,Rohit Kumar,Pune,Maharashtra,Headphones,Electronics,3,1606.76,0,Net Banking,Cancelled
+ORD-2025-0173,02-11-2025,Pooja Das,Lucknow,Uttar Pradesh,USB Drive,Electronics,5,470.66,15,Credit Card,Delivered
+ORD-2025-0174,11-11-2025,Rahul Singh,Indore,Madhya Pradesh,Rice 5kg,Groceries,3,420.39,10,UPI,Returned
+ORD-2025-0175,19-07-2025,Sneha Patel,Gurugram,Haryana,Wireless Mouse,Electronics,4,562.4,10,Debit Card,Delivered
+ORD-2025-0176,04-05-2025,Deepak Tiwari,Gurugram,Haryana,Headphones,Electronics,1,2016.05,20,Debit Card,Delivered
+ORD-2025-0177,26-11-2025,Ananya Mishra,Varanasi,Uttar Pradesh,Cookware Set,Home & Kitchen,2,2508.25,20,Cash,Delivered
+ORD-2025-0178,19-01-2025,Sanjay Kumar,Patna,Bihar,USB Drive,Electronics,3,506.31,0,UPI,Delivered
+ORD-2025-0179,10-05-2025,Amit Yadav,Indore,Madhya Pradesh,Pulses 1kg,Groceries,1,161.48,0,Debit Card,Delivered
+ORD-2025-0180,08-07-2025,Ananya Mishra,New Delhi,Delhi,Mixer Grinder,Home & Kitchen,4,3366.67,20,Cash,Delivered
+ORD-2025-0181,08-07-2025,Isha Roy,Gaya,Bihar,Pulses 1kg,Groceries,5,136.79,0,Cash,Delivered
+ORD-2025-0182,14-06-2025,Amit Yadav,Pune,Maharashtra,Jeans,Clothing,1,1403.96,20,Debit Card,Cancelled
+ORD-2025-0183,29-06-2025,Pooja Das,Pune,Maharashtra,T-Shirt,Clothing,4,431.55,5,Cash,Delivered
+ORD-2025-0184,06-07-2025,Rahul Singh,Varanasi,Uttar Pradesh,USB Drive,Electronics,5,621.71,20,UPI,Delivered
+ORD-2025-0185,04-02-2025,Sneha Patel, KOLKATA ,West Bengal,Keyboard,Electronics,2,1066.36,5,Cash,Returned
+ORD-2025-0186,09-07-2025,Pooja Das,Varanasi,Uttar Pradesh,T-Shirt,Clothing,3,501.68,0,Credit Card,Returned
+ORD-2025-0187,29-11-2025,Aarav Sharma,Gurugram,Haryana,Tea 500g,Groceries,3,262.46,0,Credit Card,Cancelled
+ORD-2025-0188,15-05-2025,Pooja Das,Bengaluru,Karnataka,Rice 5kg,Groceries,3,493.39,0,Debit Card,Cancelled
+ORD-2025-0189,07-02-2025,Ananya Mishra,Jaipur,Rajasthan,Keyboard,Electronics,4,864.91,20,UPI,Delivered
+ORD-2025-0190,03-06-2025,Karan Mehta,Gurugram,Haryana,Headphones,Electronics,2,1978.44,20,Credit Card,Delivered
+ORD-2025-0191,13-04-2025,Aarav Sharma,Bengaluru,Karnataka,Men's Shirt,Clothing,2,838.64,10,Debit Card,Returned
+ORD-2025-0192,10-11-2025,Isha Roy,Gurugram,Haryana,Cooking Oil 1L,Groceries,1,139.68,10,Cash,Returned
+ORD-2025-0193,06-03-2025,Ananya Mishra,Pune,Maharashtra,Rice 5kg,Groceries,3,483.67,10,Net Banking,Delivered
+ORD-2025-0194,10-08-2025,Riya Jain,Patna,Bihar,Women's Kurta,Clothing,5,1401.33,0,UPI,Returned
+ORD-2025-0195,24-03-2025,Sneha Patel,Patna,Bihar,Water Bottle,Home & Kitchen,3,469.69,0,Net Banking,Delivered
+ORD-2025-0196,22-11-2025,Amit Yadav,Lucknow,Uttar Pradesh,Water Bottle,Home & Kitchen,5,377.48,20,Net Banking,Returned
+ORD-2025-0197,29-03-2025,Sneha Patel,Lucknow,Uttar Pradesh,Women's Kurta,Clothing,5,1321.56,15,Net Banking,Delivered
+ORD-2025-0198,25-11-2025,Deepak Tiwari,Ballia,Uttar Pradesh,Wireless Mouse,Electronics,5,612.71,0,Net Banking,Cancelled
+ORD-2025-0199,25-11-2025,Rohit Kumar,Ballia,Uttar Pradesh,Tea 500g,Groceries,3,285.33,20,Debit Card,Cancelled
+ORD-2025-0200,14-08-2025,Sneha Patel,Lucknow,Uttar Pradesh,Keyboard,Electronics,4,968.51,0,Net Banking,Delivered
+ORD-2025-0201,24-07-2025,Vikas Pandey,New Delhi,Delhi,Cookware Set,Home & Kitchen,2,2454.6,15,UPI,Delivered
+ORD-2025-0202,17-05-2025,Aarav Sharma,Jodhpur,Rajasthan,Rice 5kg,Groceries,4,421.55,0,Debit Card,Cancelled
+ORD-2025-0203,17-06-2025,Deepak Tiwari,Pune,Maharashtra,Women's Kurta,Clothing,5,1321.77,0,Credit Card,Cancelled
+ORD-2025-0204,07-06-2025,Vikas Pandey,Bengaluru,Karnataka,Pulses 1kg,Groceries,4,124.43,10,Cash,Delivered
+ORD-2025-0205,26-01-2025,Karan Mehta,Jaipur,Rajasthan,Mixer Grinder,Home & Kitchen,3,2966.29,20,Cash,Delivered
+ORD-2025-0206,09-08-2025,Sneha Patel,Hyderabad,Telangana,Wireless Mouse,Electronics,2,753.26,20,Cash,Delivered
+ORD-2025-0207,19-10-2025,Amit Yadav,Varanasi,Uttar Pradesh,Rice 5kg,Groceries,5,413.16,15,UPI,Cancelled
+ORD-2025-0208,16-11-2025,Rohit Kumar,Bengaluru,Karnataka,Tea 500g,Groceries,5,249.64,0,Debit Card,Delivered
+ORD-2025-0209,12-04-2025,Aarav Sharma,Hyderabad,Telangana,Water Bottle,Home & Kitchen,5,410.25,15,UPI,Delivered
+ORD-2025-0210,23-09-2025,Rahul Singh,Patna,Bihar,Bedsheet,Home & Kitchen,4,901.23,15,Debit Card,Returned
+ORD-2025-0211,12-11-2025,Riya Jain,New Delhi,Delhi,T-Shirt,Clothing,3,527.84,15,Net Banking,Returned
+ORD-2025-0212,09-01-2025,Rohit Kumar,Chennai,Tamil Nadu,Bedsheet,Home & Kitchen,3,964.97,0,Net Banking,Delivered
+ORD-2025-0213,02-12-2025,Aarav Sharma,Ballia,Uttar Pradesh,Tea 500g,Groceries,5,294.61,20,Net Banking,Cancelled
+ORD-2025-0214,15-12-2025,Priya Verma,Gaya,Bihar,Cooking Oil 1L,Groceries,2,137.77,20,Credit Card,Delivered
+ORD-2025-0215,19-03-2025,Vikas Pandey,Kolkata,West Bengal,Bedsheet,Home & Kitchen,4,1090.58,10,Net Banking,Cancelled
+ORD-2025-0216,15-10-2025,Vikas Pandey,Varanasi,Uttar Pradesh,Women's Kurta,Clothing,3,1438.01,10,Cash,Delivered
+ORD-2025-0217,07-10-2025,Karan Mehta,Gaya,Bihar,Tea 500g,Groceries,3,304.24,20,Debit Card,Returned
+ORD-2025-0218,23-05-2025,Deepak Tiwari,Chennai,Tamil Nadu,Women's Kurta,Clothing,5,1144.42,5,Debit Card,Delivered
+ORD-2025-0219,28-06-2025,Amit Yadav,Chennai,Tamil Nadu,Bedsheet,Home & Kitchen,5,1175.62,20,Debit Card,Delivered
+ORD-2025-0220,26-06-2025,Isha Roy,Hyderabad,Telangana,Pulses 1kg,Groceries,2,137.99,5,UPI,Delivered
+ORD-2025-0221,20-04-2025,Sanjay Kumar,Kolkata,West Bengal,Bedsheet,Home & Kitchen,2,1138.64,5,Net Banking,Delivered
+ORD-2025-0222,05-05-2025,Neha Gupta,Patna,Bihar,Keyboard,Electronics,1,1030.22,15,Credit Card,Delivered
+ORD-2025-0223,30-08-2025,Aarav Sharma,Kanpur,Uttar Pradesh,Tea 500g,Groceries,1,304.76,0,Net Banking,Delivered
+ORD-2025-0224,30-11-2025,Sneha Patel,Pune,Maharashtra,Pulses 1kg,Groceries,2,161.61,5,Debit Card,Delivered
+ORD-2025-0225,31-03-2025,Sanjay Kumar,Lucknow,Uttar Pradesh,Men's Shirt,Clothing,4,1041.75,0,UPI,Cancelled
+ORD-2025-0226,20-01-2025,Priya Verma,Chennai,Tamil Nadu,Jeans,Clothing,1,1526.15,15,Debit Card,Delivered
+ORD-2025-0227,16-09-2025,Sneha Patel,Kolkata,West Bengal,Cooking Oil 1L,Groceries,4,151.28,0,Credit Card,Cancelled
+ORD-2025-0228,22-06-2025,Rahul Singh,Bhopal,Madhya Pradesh,Men's Shirt,Clothing,3,942.8,0,Net Banking,Cancelled
+ORD-2025-0229,25-07-2025,Ananya Mishra,Pune,Maharashtra,Mixer Grinder,Home & Kitchen,1,2651.64,0,Debit Card,Delivered
+ORD-2025-0230,01-05-2025,Amit Yadav,Ballia,Uttar Pradesh,Bedsheet,Home & Kitchen,4,1112.7,5,Net Banking,Returned
+ORD-2025-0231,21-12-2025,Ananya Mishra,Ballia,Uttar Pradesh,Cookware Set,Home & Kitchen,2,1916.96,0,Debit Card,Delivered
+ORD-2025-0232,24-11-2025,Neha Gupta,Mumbai,Maharashtra,Mixer Grinder,Home & Kitchen,3,2837.08,0,Credit Card,Cancelled
+ORD-2025-0233,01-08-2025,Deepak Tiwari,Patna,Bihar,Tea 500g,Groceries,5,327.45,15,Credit Card,Delivered
+ORD-2025-0234,09-02-2025,Sanjay Kumar,Lucknow,Uttar Pradesh,Tea 500g,Groceries,5,249.0,15,Net Banking,Delivered
+ORD-2025-0235,17-06-2025,Neha Gupta,Hyderabad,Telangana,Women's Kurta,Clothing,5,1204.57,20,Net Banking,Cancelled
+ORD-2025-0236,21-08-2025,Pooja Das,Lucknow,Uttar Pradesh,Rice 5kg,Groceries,2,463.34,10,UPI,Returned
+ORD-2025-0237,22-07-2025,Neha Gupta,Kolkata,West Bengal,Mixer Grinder,Home & Kitchen,3,3292.56,20,Net Banking,Delivered
+ORD-2025-0238,25-12-2025,Sanjay Kumar,Varanasi,Uttar Pradesh,Tea 500g,Groceries,1,291.03,0,UPI,Cancelled
+ORD-2025-0239,03-04-2025,Karan Mehta,Varanasi,Uttar Pradesh,Bedsheet,Home & Kitchen,2,1116.92,20,Cash,Delivered
+ORD-2025-0240,12-07-2025,Riya Jain,Mumbai,Maharashtra,Pulses 1kg,Groceries,1,157.9,20,Net Banking,Delivered
+ORD-2025-0241,03-10-2025,Neha Gupta,Gurugram,Haryana,Keyboard,Electronics,4,983.34,20,UPI,Delivered
+ORD-2025-0242,30-09-2025,Ananya Mishra,Indore,Madhya Pradesh,Pulses 1kg,Groceries,4,165.04,0,Debit Card,Delivered
+ORD-2025-0243,17-01-2025,Neha Gupta,Bhopal,Madhya Pradesh,Men's Shirt,Clothing,4,957.64,0,Credit Card,Delivered
+ORD-2025-0244,03-11-2025,Rohit Kumar,Kanpur,Uttar Pradesh,USB Drive,Electronics,1,514.61,0,Cash,Delivered
+ORD-2025-0245,13-03-2025,Riya Jain,Hyderabad,Telangana,Men's Shirt,Clothing,5,1076.75,0,Net Banking,Delivered
+ORD-2025-0246,15-03-2025,Amit Yadav,New Delhi,Delhi,Jeans,Clothing,5,1482.86,5,UPI,Returned
+ORD-2025-0247,25-01-2025,Rohit Kumar,Gaya,Bihar,Pulses 1kg,Groceries,3,171.04,20,Net Banking,Delivered
+ORD-2025-0248,03-06-2025,Ananya Mishra,Pune,Maharashtra,Cooking Oil 1L,Groceries,4,146.3,15,Credit Card,Delivered
+ORD-2025-0249,30-01-2025,Vikas Pandey,Indore,Madhya Pradesh,T-Shirt,Clothing,5,496.22,10,Net Banking,Delivered
+ORD-2025-0250,15-04-2025,Riya Jain,Mumbai,Maharashtra,Jeans,Clothing,3,1721.08,10,Debit Card,Delivered
+ORD-2025-0251,18-05-2025,Aarav Sharma,Hyderabad,Telangana,Men's Shirt,Clothing,4,976.12,15,UPI,Delivered
+ORD-2025-0252,17-04-2025,Neha Gupta,Hyderabad,Telangana,T-Shirt,Clothing,3,477.1,0,Credit Card,Delivered
+ORD-2025-0253,23-07-2025,Rohit Kumar,Chennai,Tamil Nadu,Women's Kurta,Clothing,2,1250.83,5,Cash,Returned
+ORD-2025-0254,04-07-2025,Priya Verma,Gurugram,Haryana,Cookware Set,Home & Kitchen,5,2548.61,10,Cash,Delivered
+ORD-2025-0255,31-07-2025,Isha Roy,Jaipur,Rajasthan,Cookware Set,Home & Kitchen,1,2302.1,0,Credit Card,Delivered
+ORD-2025-0256,20-03-2025,Pooja Das,Bhopal,Madhya Pradesh,Tea 500g,Groceries,2,270.33,10,Credit Card,Cancelled
+ORD-2025-0257,08-09-2025,Deepak Tiwari,Hyderabad,Telangana,Cookware Set,Home & Kitchen,4,2223.83,20,Debit Card,Delivered
+ORD-2025-0258,05-10-2025,Riya Jain,Patna,Bihar,Cooking Oil 1L,Groceries,1,165.34,0,UPI,Delivered
+ORD-2025-0259,04-02-2025,Ananya Mishra,Pune,Maharashtra,Women's Kurta,Clothing,2,1022.99,15,Debit Card,Delivered
+ORD-2025-0260,04-01-2025,Aarav Sharma,Chennai,Tamil Nadu,Rice 5kg,Groceries,5,469.38,0,Net Banking,Delivered
+ORD-2025-0261,15-09-2025,Priya Verma,Hyderabad,Telangana,Mixer Grinder,Home & Kitchen,4,3282.13,0,UPI,Returned
+ORD-2025-0262,14-11-2025,,Patna,Bihar,Women's Kurta,Clothing,5,1125.08,5,Cash,Delivered
+ORD-2025-0263,17-10-2025,Amit Yadav,Gurugram,Haryana,Pulses 1kg,Groceries,2,173.5,0,UPI,Delivered
+ORD-2025-0264,13-07-2025,Aarav Sharma,Lucknow,Uttar Pradesh,Pulses 1kg,Groceries,5,147.41,20,Credit Card,Delivered
+ORD-2025-0265,17-10-2025,,Chennai,Tamil Nadu,Tea 500g,Groceries,1,325.69,0,Credit Card,Returned
+ORD-2025-0266,08-02-2025,Karan Mehta,Chennai,Tamil Nadu,Mixer Grinder,Home & Kitchen,3,3376.64,15,UPI,Delivered
+ORD-2025-0267,28-10-2025,Riya Jain,New Delhi,Delhi,Keyboard,Electronics,2,1057.62,20,Cash,Delivered
+ORD-2025-0268,18-10-2025,Sneha Patel,Indore,Madhya Pradesh,Women's Kurta,Clothing,4,1303.27,15,Cash,Delivered
+ORD-2025-0269,20-02-2025,Sneha Patel,Lucknow,Uttar Pradesh,Mixer Grinder,Home & Kitchen,4,2699.69,0,Net Banking,Returned
+ORD-2025-0270,21-11-2025,Ananya Mishra,Mumbai,Maharashtra,Mixer Grinder,Home & Kitchen,3,3259.18,10,Credit Card,Delivered
+ORD-2025-0271,06-04-2025,Deepak Tiwari,Hyderabad,Telangana,Pulses 1kg,Groceries,5,156.78,0,Net Banking,Delivered
+ORD-2025-0272,18-05-2025,Rahul Singh,Jodhpur,Rajasthan,Wireless Mouse,Electronics,2,638.95,20,Cash,Delivered
+ORD-2025-0273,03-01-2025,Priya Verma,Gurugram,Haryana,Wireless Mouse,Electronics,3,653.68,5,Credit Card,Delivered
+ORD-2025-0274,13-10-2025,Aarav Sharma,Gaya,Bihar,Pulses 1kg,Groceries,5,149.26,0,UPI,Delivered
+ORD-2025-0275,17-07-2025,Deepak Tiwari,Hyderabad,Telangana,Headphones,Electronics,1,1713.86,10,UPI,Returned
+ORD-2025-0275,28-03-2025,Ananya Mishra,Jodhpur,Rajasthan,T-Shirt,Clothing,2,471.12,5,Credit Card,Delivered
+ORD-2025-0277,04-08-2025,Sneha Patel,Gaya,Bihar,Tea 500g,Groceries,3,285.45,0,Debit Card,Delivered
+ORD-2025-0278,24-02-2025,Sneha Patel,Chennai,Tamil Nadu,T-Shirt,Clothing,2,477.36,10,Net Banking,Cancelled
+ORD-2025-0279,09-08-2025,Pooja Das,New Delhi,Delhi,Tea 500g,Groceries,5,251.34,5,Credit Card,Cancelled
+ORD-2025-0280,13-06-2025,Ananya Mishra,New Delhi,Delhi,T-Shirt,Clothing,3,552.5,20,Net Banking,Delivered
+ORD-2025-0281,21-07-2025,Neha Gupta,New Delhi,Delhi,Tea 500g,Groceries,3,249.16,15,Net Banking,Returned
+ORD-2025-0282,29-12-2025,Riya Jain,Gaya,Bihar,USB Drive,Electronics,2,551.9,5,UPI,Cancelled
+ORD-2025-0283,04-05-2025,Rohit Kumar,Chennai,Tamil Nadu,Jeans,Clothing,3,1727.77,20,Cash,Delivered
+ORD-2025-0284,01-10-2025,Rohit Kumar,Kolkata,West Bengal,Pulses 1kg,Groceries,5,170.12,20,Net Banking,Delivered
+ORD-2025-0285,08-05-2025,Aarav Sharma,Gurugram,Haryana,Wireless Mouse,Electronics,3,590.34,15,Net Banking,Cancelled
+ORD-2025-0286,06-01-2025,Isha Roy,New Delhi,Delhi,Rice 5kg,Groceries,1,423.25,15,Net Banking,Returned
+ORD-2025-0287,20-07-2025,Isha Roy,Jodhpur,Rajasthan,Tea 500g,Groceries,4,313.69,15,Net Banking,Delivered
+ORD-2025-0288,23-02-2025,Priya Verma,Gurugram,Haryana,USB Drive,Electronics,3,547.58,0,Credit Card,Delivered
+ORD-2025-0289,16-04-2025,Priya Verma,Indore,Madhya Pradesh,Bedsheet,Home & Kitchen,5,1018.01,10,Cash,Cancelled
+ORD-2025-0290,23-01-2025,Karan Mehta,New Delhi,Delhi,Headphones,Electronics,1,1544.23,5,UPI,Delivered
+ORD-2025-0291,19-06-2025,Neha Gupta,Jodhpur,Rajasthan,Women's Kurta,Clothing,5,1198.08,10,Cash,Delivered
+ORD-2025-0292,15-01-2025,Pooja Das,Gaya,Bihar,Pulses 1kg,Groceries,5,168.07,10,Cash,Cancelled
+ORD-2025-0293,23-05-2025,Rahul Singh,Ballia,Uttar Pradesh,Women's Kurta,Clothing,1,1261.43,15,Debit Card,Delivered
+ORD-2025-0294,15-05-2025,Sneha Patel,Jaipur,Rajasthan,Rice 5kg,Groceries,4,465.62,20,Net Banking,Cancelled
+ORD-2025-0295,30-06-2025,Isha Roy,Mumbai,Maharashtra,Headphones,Electronics,4,1918.94,20,Debit Card,Returned
+ORD-2025-0296,02-03-2025,Sneha Patel,Lucknow,Uttar Pradesh,Jeans,Clothing,2,1530.06,0,Credit Card,Returned
+ORD-2025-0297,22-10-2025,Karan Mehta,Mumbai,Maharashtra,Cooking Oil 1L,Groceries,4,159.69,10,Net Banking,Delivered
+ORD-2025-0298,28-05-2025,Pooja Das,Hyderabad,Telangana,T-Shirt,Clothing,2,456.83,10,UPI,Delivered
+ORD-2025-0299,10-04-2025,Karan Mehta,Ballia,Uttar Pradesh,Cooking Oil 1L,Groceries,4,189.97,15,Cash,Cancelled
+ORD-2025-0300,08-09-2025,Deepak Tiwari,Chennai,Tamil Nadu,Pulses 1kg,Groceries,2,127.45,0,Credit Card,Delivered
+ORD-2025-0301,03-10-2025,Pooja Das,Varanasi,Uttar Pradesh,Water Bottle,Home & Kitchen,3,362.64,10,Cash,Returned
+ORD-2025-0302,18-05-2025,Vikas Pandey,Bengaluru,Karnataka,Wireless Mouse,Electronics,5,739.8,5,UPI,Cancelled
+ORD-2025-0303,22-02-2025,Ananya Mishra,Hyderabad,Telangana,T-Shirt,Clothing,2,476.14,0,Debit Card,Delivered
+ORD-2025-0304,02-05-2025,Isha Roy,Lucknow,Uttar Pradesh,Rice 5kg,Groceries,2,510.19,15,Debit Card,Returned
+ORD-2025-0305,16-04-2025,Sneha Patel,Pune,Maharashtra,Women's Kurta,Clothing,2,1357.15,15,Net Banking,Delivered
+ORD-2025-0306,27-12-2025,Riya Jain,Hyderabad,Telangana,Jeans,Clothing,3,1521.08,5,Net Banking,Delivered
+ORD-2025-0307,22-05-2025,,Patna,Bihar,Rice 5kg,Groceries,2,492.97,0,Credit Card,Delivered
+ORD-2025-0308,14-03-2025,Rohit Kumar,Jodhpur,Rajasthan,Pulses 1kg,Groceries,5,155.34,20,Cash,Cancelled
+ORD-2025-0309,21-09-2025,Ananya Mishra,Lucknow,Uttar Pradesh,USB Drive,Electronics,3,601.23,5,Cash,Delivered
+ORD-2025-0310,22-11-2025,Rohit Kumar,Ballia,Uttar Pradesh,USB Drive,Electronics,3,631.15,15,Credit Card,Cancelled
+ORD-2025-0311,15-06-2025,Rahul Singh,Jaipur,Rajasthan,Tea 500g,Groceries,3,271.1,15,Net Banking,Cancelled
+ORD-2025-0312,20-02-2025,Ananya Mishra,New Delhi,Delhi,Wireless Mouse,Electronics,4,556.2,0,Cash,Delivered
+ORD-2025-0313,29-11-2025,Priya Verma,Pune,Maharashtra,Women's Kurta,Clothing,3,1085.86,5,Debit Card,Delivered
+ORD-2025-0314,27-01-2025,Isha Roy,Lucknow,Uttar Pradesh,Water Bottle,Home & Kitchen,4,426.52,20,Credit Card,Cancelled
+ORD-2025-0315,20-04-2025,Neha Gupta, LUCKNOW ,Uttar Pradesh,Wireless Mouse,Electronics,4,570.23,15,Net Banking,Cancelled
+ORD-2025-0316,03-03-2025,Priya Verma,Ballia,Uttar Pradesh,Headphones,Electronics,4,1967.24,10,Credit Card,Cancelled
+ORD-2025-0317,10-06-2025,Rohit Kumar,Lucknow,Uttar Pradesh,Wireless Mouse,Electronics,3,752.92,0,Credit Card,Delivered
+ORD-2025-0318,14-08-2025,Isha Roy,Lucknow,Uttar Pradesh,Keyboard,Electronics,3,1047.71,20,Credit Card,Cancelled
+ORD-2025-0319,21-02-2025,Isha Roy,Kolkata,West Bengal,Men's Shirt,Clothing,2,1000.91,15,Cash,Delivered
+ORD-2025-0320,07-05-2025,Vikas Pandey,Pune,Maharashtra,Water Bottle,Home & Kitchen,3,429.17,0,Net Banking,Returned
+ORD-2025-0321,16-04-2025,Isha Roy,Indore,Madhya Pradesh,Headphones,Electronics,5,1912.36,0,Cash,Delivered
+ORD-2025-0322,17-07-2025,Pooja Das,Varanasi,Uttar Pradesh,T-Shirt,Clothing,1,466.25,20,UPI,Returned
+ORD-2025-0323,09-03-2025,Rohit Kumar,Ballia,Uttar Pradesh,Cookware Set,Home & Kitchen,4,2531.68,15,Debit Card,Returned
+ORD-2025-0324,09-01-2025,Neha Gupta,Gaya,Bihar,Rice 5kg,Groceries,5,393.14,5,UPI,Delivered
+ORD-2025-0325,05-08-2025,Vikas Pandey,Mumbai,Maharashtra,Bedsheet,Home & Kitchen,4,877.97,15,Net Banking,Delivered
+ORD-2025-0326,10-02-2025,Vikas Pandey,Bhopal,Madhya Pradesh,Headphones,Electronics,5,2110.18,0,Debit Card,Cancelled
+ORD-2025-0327,03-05-2025,Priya Verma,Lucknow,Uttar Pradesh,Bedsheet,Home & Kitchen,1,934.63,10,Cash,Returned
+ORD-2025-0328,03-03-2025,Aarav Sharma,Varanasi,Uttar Pradesh,Water Bottle,Home & Kitchen,1,438.01,20,Credit Card,Cancelled
+ORD-2025-0329,10-07-2025,Isha Roy,Gurugram,Haryana,Water Bottle,Home & Kitchen,2,443.86,5,UPI,Delivered
+ORD-2025-0330,26-09-2025,Karan Mehta,New Delhi,Delhi,Tea 500g,Groceries,1,263.77,15,UPI,Cancelled
+ORD-2025-0331,13-09-2025,Amit Yadav,Kolkata,West Bengal,Mixer Grinder,Home & Kitchen,5,2633.48,0,UPI,Returned
+ORD-2025-0332,23-01-2025,Sneha Patel,Kanpur,Uttar Pradesh,Men's Shirt,Clothing,1,841.1,10,Cash,Delivered
+ORD-2025-0333,25-04-2025,Sneha Patel,Gaya,Bihar,USB Drive,Electronics,3,515.29,20,Debit Card,Delivered
+ORD-2025-0334,02-04-2025,Rohit Kumar,Gurugram,Haryana,Wireless Mouse,Electronics,2,735.49,0,UPI,Cancelled
+ORD-2025-0335,14-02-2025,Neha Gupta,Indore,Madhya Pradesh,Cookware Set,Home & Kitchen,5,2220.68,5,Debit Card,Returned
+ORD-2025-0336,08-07-2025,Isha Roy,Indore,Madhya Pradesh,T-Shirt,Clothing,5,593.88,0,,Delivered
+ORD-2025-0337,13-01-2025,Riya Jain,Patna,Bihar,USB Drive,Electronics,2,571.75,20,UPI,Delivered
+ORD-2025-0338,23-02-2025,Rohit Kumar,Ballia,Uttar Pradesh,Tea 500g,Groceries,2,289.92,0,Cash,Delivered
+ORD-2025-0339,23-01-2025,Rohit Kumar,Patna,Bihar,Mixer Grinder,Home & Kitchen,2,3374.58,15,Debit Card,Cancelled
+ORD-2025-0340,23-11-2025,Aarav Sharma,Lucknow,Uttar Pradesh,Keyboard,Electronics,4,832.38,15,Cash,Delivered
+ORD-2025-0341,11-06-2025,Sneha Patel,Jodhpur,Rajasthan,Cookware Set,Home & Kitchen,4,2408.46,20,Debit Card,Cancelled
+ORD-2025-0342,14-04-2025,Priya Verma,Bhopal,Madhya Pradesh,Men's Shirt,Clothing,2,1009.56,15,Credit Card,Delivered
+ORD-2025-0343,10-06-2025,Deepak Tiwari,Gaya,Bihar,Pulses 1kg,Groceries,4,129.38,5,Credit Card,Cancelled
+ORD-2025-0344,03-03-2025,Amit Yadav,Indore,Madhya Pradesh,Tea 500g,Groceries,1,253.45,20,Net Banking,Delivered
+ORD-2025-0345,16-02-2025,Vikas Pandey,Jaipur,Rajasthan,Water Bottle,Home & Kitchen,2,474.39,10,UPI,Delivered
+ORD-2025-0346,27-07-2025,Neha Gupta, BHOPAL ,Madhya Pradesh,Men's Shirt,Clothing,4,939.08,15,UPI,Cancelled
+ORD-2025-0347,07-01-2025,Rahul Singh,Kanpur,Uttar Pradesh,Men's Shirt,Clothing,1,1025.43,0,Credit Card,Cancelled
+ORD-2025-0348,08-02-2025,Sanjay Kumar,Gurugram,Haryana,Headphones,Electronics,1,2158.21,0,Cash,Delivered
+ORD-2025-0349,22-01-2025,Rohit Kumar,Lucknow,Uttar Pradesh,Mixer Grinder,Home & Kitchen,4,2515.53,15,Cash,Cancelled
+ORD-2025-0350,30-03-2025,Amit Yadav,Ballia,Uttar Pradesh,Pulses 1kg,Groceries,3,134.15,0,Debit Card,Cancelled
+ORD-2025-0351,28-11-2025,Ananya Mishra,Patna,Bihar,Keyboard,Electronics,3,973.38,15,UPI,Delivered
+ORD-2025-0352,03-08-2025,Neha Gupta,Bhopal,Madhya Pradesh,Cooking Oil 1L,Groceries,2,171.99,15,Net Banking,Delivered
+ORD-2025-0353,06-10-2025,Vikas Pandey,Mumbai,Maharashtra,Bedsheet,Home & Kitchen,4,969.44,15,Debit Card,Cancelled
+ORD-2025-0354,13-06-2025,Aarav Sharma,Bhopal,Madhya Pradesh,Men's Shirt,Clothing,5,833.06,5,Cash,Returned
+ORD-2025-0355,21-02-2025,Vikas Pandey,Gurugram,Haryana,Women's Kurta,Clothing,2,1294.8,5,UPI,Delivered
+ORD-2025-0356,01-04-2025,Isha Roy,Mumbai,Maharashtra,Water Bottle,Home & Kitchen,2,421.9,20,Debit Card,Returned
+ORD-2025-0357,16-10-2025,Vikas Pandey,Ballia,Uttar Pradesh,Water Bottle,Home & Kitchen,2,455.99,10,Debit Card,Delivered
+ORD-2025-0358,29-01-2025,,Chennai,Tamil Nadu,Wireless Mouse,Electronics,2,689.38,0,Cash,Delivered
+ORD-2025-0359,24-06-2025,Aarav Sharma,New Delhi,Delhi,Women's Kurta,Clothing,2,1404.72,5,UPI,Delivered
+ORD-2025-0360,07-02-2025,Rohit Kumar,Patna,Bihar,Headphones,Electronics,3,1973.86,20,Net Banking,Delivered
+ORD-2025-0361,11-03-2025,Deepak Tiwari,New Delhi,Delhi,Cookware Set,Home & Kitchen,2,2432.8,10,Cash,Delivered
+ORD-2025-0362,07-12-2025,Amit Yadav,Gaya,Bihar,Water Bottle,Home & Kitchen,5,452.89,10,Debit Card,Delivered
+ORD-2025-0363,18-10-2025,Sanjay Kumar,Gaya,Bihar,USB Drive,Electronics,1,502.55,5,Net Banking,Delivered
+ORD-2025-0364,19-06-2025,Rahul Singh,Kanpur,Uttar Pradesh,Cooking Oil 1L,Groceries,1,149.33,5,UPI,Delivered
+ORD-2025-0365,18-04-2025,Amit Yadav,Kolkata,West Bengal,Headphones,Electronics,2,1966.7,5,UPI,Delivered
+ORD-2025-0366,03-08-2025,Sanjay Kumar,Varanasi,Uttar Pradesh,Pulses 1kg,Groceries,2,168.14,10,Cash,Delivered
+ORD-2025-0367,03-09-2025,Neha Gupta,Hyderabad,Telangana,Rice 5kg,Groceries,5,485.03,20,Credit Card,Cancelled
+ORD-2025-0368,11-01-2025,Priya Verma,Lucknow,Uttar Pradesh,Headphones,Electronics,3,1694.51,0,Debit Card,Delivered
+ORD-2025-0369,08-10-2025,Sanjay Kumar,Mumbai,Maharashtra,Men's Shirt,Clothing,1,870.49,15,Cash,Delivered
+ORD-2025-0370,22-03-2025,Neha Gupta,Pune,Maharashtra,T-Shirt,Clothing,1,441.83,0,Cash,Returned
+ORD-2025-0371,02-06-2025,Pooja Das,Hyderabad,Telangana,Cookware Set,Home & Kitchen,2,1942.97,10,Net Banking,Cancelled
+ORD-2025-0372,02-01-2025,Karan Mehta,Patna,Bihar,Headphones,Electronics,4,1585.21,20,Net Banking,Cancelled
+ORD-2025-0373,16-04-2025,Ananya Mishra,Jaipur,Rajasthan,Wireless Mouse,Electronics,2,697.69,0,UPI,Delivered
+ORD-2025-0374,05-12-2025,Rohit Kumar,Mumbai,Maharashtra,Pulses 1kg,Groceries,3,127.88,15,Credit Card,Delivered
+ORD-2025-0375,17-08-2025,Amit Yadav,Mumbai,Maharashtra,Water Bottle,Home & Kitchen,1,375.92,10,Credit Card,Delivered
+ORD-2025-0376,13-02-2025,Deepak Tiwari,Varanasi,Uttar Pradesh,Men's Shirt,Clothing,3,1018.44,10,Net Banking,Delivered
+ORD-2025-0377,25-09-2025,Riya Jain,Hyderabad,Telangana,USB Drive,Electronics,4,653.38,20,Cash,Returned
+ORD-2025-0378,10-02-2025,Aarav Sharma,Jodhpur,Rajasthan,Tea 500g,Groceries,4,326.47,20,Net Banking,Returned
+ORD-2025-0379,18-08-2025,Neha Gupta,Bengaluru,Karnataka,Men's Shirt,Clothing,2,1062.77,0,Credit Card,Delivered
+ORD-2025-0380,16-12-2025,Rahul Singh,Varanasi,Uttar Pradesh,Rice 5kg,Groceries,4,414.3,20,Net Banking,Delivered
+ORD-2025-0381,18-07-2025,Riya Jain,New Delhi,Delhi,Wireless Mouse,Electronics,5,642.9,5,Debit Card,Returned
+ORD-2025-0382,27-02-2025,Pooja Das,Kolkata,West Bengal,USB Drive,Electronics,4,496.31,15,Net Banking,Delivered
+ORD-2025-0383,02-10-2025,Rohit Kumar,Kanpur,Uttar Pradesh,Headphones,Electronics,3,2083.07,5,Cash,Returned
+ORD-2025-0384,22-05-2025,Karan Mehta,Chennai,Tamil Nadu,Keyboard,Electronics,4,855.33,15,Cash,Delivered
+ORD-2025-0385,26-01-2025,Aarav Sharma,Mumbai,Maharashtra,Water Bottle,Home & Kitchen,4,467.74,5,Debit Card,Delivered
+ORD-2025-0386,23-12-2025,Rahul Singh,Indore,Madhya Pradesh,Bedsheet,Home & Kitchen,1,1189.18,0,Debit Card,Cancelled
+ORD-2025-0387,06-11-2025,Sanjay Kumar,New Delhi,Delhi,Bedsheet,Home & Kitchen,1,914.86,0,Cash,Cancelled
+ORD-2025-0388,21-09-2025,Vikas Pandey,Bengaluru,Karnataka,Mixer Grinder,Home & Kitchen,2,2530.73,20,Cash,Delivered
+ORD-2025-0389,09-04-2025,Aarav Sharma,Bengaluru,Karnataka,Keyboard,Electronics,2,1085.79,0,Cash,Delivered
+ORD-2025-0390,08-07-2025,Sanjay Kumar,Gurugram,Haryana,Jeans,Clothing,4,1641.84,20,UPI,Delivered
+ORD-2025-0391,01-11-2025,Pooja Das,Jodhpur,Rajasthan,Bedsheet,Home & Kitchen,4,911.24,10,Net Banking,Delivered
+ORD-2025-0392,19-12-2025,Aarav Sharma,Gurugram,Haryana,Jeans,Clothing,1,1518.69,10,Credit Card,Returned
+ORD-2025-0393,13-12-2025,Vikas Pandey,Jaipur,Rajasthan,Women's Kurta,Clothing,2,1132.07,10,UPI,Delivered
+ORD-2025-0394,04-11-2025,Deepak Tiwari,Chennai,Tamil Nadu,Women's Kurta,Clothing,1,1113.06,15,Debit Card,Delivered
+ORD-2025-0395,24-08-2025,Karan Mehta,Pune,Maharashtra,Tea 500g,Groceries,3,259.38,5,Net Banking,Returned
+ORD-2025-0396,19-09-2025,Pooja Das,Mumbai,Maharashtra,Wireless Mouse,Electronics,3,680.23,15,Debit Card,Delivered
+ORD-2025-0397,22-06-2025,Amit Yadav,Kanpur,Uttar Pradesh,Rice 5kg,Groceries,3,483.39,5,Debit Card,Delivered
+ORD-2025-0398,04-11-2025,Rahul Singh,Patna,Bihar,Men's Shirt,Clothing,4,971.99,20,UPI,Cancelled
+ORD-2025-0399,27-07-2025,Isha Roy,Indore,Madhya Pradesh,Bedsheet,Home & Kitchen,4,1106.75,15,Net Banking,Delivered
+ORD-2025-0400,10-12-2025,Riya Jain,New Delhi,Delhi,T-Shirt,Clothing,3,512.75,0,Net Banking,Delivered
+ORD-2025-0401,07-03-2025,Deepak Tiwari,Indore,Madhya Pradesh,USB Drive,Electronics,3,607.1,15,Credit Card,Delivered
+ORD-2025-0402,25-04-2025,,Lucknow,Uttar Pradesh,Jeans,Clothing,3,1594.47,5,Debit Card,Returned
+ORD-2025-0403,29-08-2025,Pooja Das,Indore,Madhya Pradesh,Rice 5kg,Groceries,1,518.96,15,Net Banking,Delivered
+ORD-2025-0404,15-12-2025,Aarav Sharma,Chennai,Tamil Nadu,Men's Shirt,Clothing,4,930.86,10,Credit Card,Delivered
+ORD-2025-0405,19-10-2025,Rahul Singh,Jaipur,Rajasthan,Bedsheet,Home & Kitchen,4,899.23,20,UPI,Cancelled
+ORD-2025-0406,21-11-2025,Neha Gupta,New Delhi,Delhi,Jeans,Clothing,1,1361.79,5,Credit Card,Returned
+ORD-2025-0407,08-03-2025,Rohit Kumar,Gaya,Bihar,Rice 5kg,Groceries,5,450.81,10,Cash,Cancelled
+ORD-2025-0408,01-10-2025,Sanjay Kumar,Mumbai,Maharashtra,Wireless Mouse,Electronics,2,718.72,0,Debit Card,Returned
+ORD-2025-0409,17-11-2025,Amit Yadav,Jaipur,Rajasthan,Wireless Mouse,Electronics,2,603.98,5,Credit Card,Delivered
+ORD-2025-0410,03-02-2025,Ananya Mishra,Mumbai,Maharashtra,Water Bottle,Home & Kitchen,1,380.79,5,Net Banking,Returned
+ORD-2025-0410,18-12-2025,Sneha Patel,Bengaluru,Karnataka,Bedsheet,Home & Kitchen,2,968.99,10,Credit Card,Delivered
+ORD-2025-0412,25-04-2025,Pooja Das,Mumbai,Maharashtra,Keyboard,Electronics,2,877.72,0,Net Banking,Delivered
+ORD-2025-0413,12-07-2025,Aarav Sharma,Kanpur,Uttar Pradesh,Mixer Grinder,Home & Kitchen,3,3246.7,15,Net Banking,Delivered
+ORD-2025-0414,20-12-2025,Priya Verma,Kanpur,Uttar Pradesh,Wireless Mouse,Electronics,1,647.32,10,Net Banking,Delivered
+ORD-2025-0415,22-12-2025,Priya Verma,Chennai,Tamil Nadu,Women's Kurta,Clothing,1,1145.51,20,Net Banking,Delivered
+ORD-2025-0416,19-09-2025,Deepak Tiwari,Patna,Bihar,Rice 5kg,Groceries,5,401.04,0,UPI,Cancelled
+ORD-2025-0417,25-09-2025,Amit Yadav,Jaipur,Rajasthan,Jeans,Clothing,2,1559.46,10,Credit Card,Delivered
+ORD-2025-0418,19-12-2025,Aarav Sharma,Hyderabad,Telangana,Cooking Oil 1L,Groceries,4,154.51,0,UPI,Delivered
+ORD-2025-0419,19-09-2025,Sanjay Kumar,Chennai,Tamil Nadu,Men's Shirt,Clothing,1,991.82,0,Debit Card,Delivered
+ORD-2025-0420,26-08-2025,Riya Jain,Kolkata,West Bengal,Cookware Set,Home & Kitchen,1,1945.97,0,UPI,Delivered
+ORD-2025-0421,01-03-2025,Aarav Sharma,Gurugram,Haryana,Bedsheet,Home & Kitchen,1,1146.79,0,Credit Card,Delivered
+ORD-2025-0422,15-11-2025,Sneha Patel,New Delhi,Delhi,Bedsheet,Home & Kitchen,3,1156.31,0,Debit Card,Delivered
+ORD-2025-0423,22-08-2025,Riya Jain,Kanpur,Uttar Pradesh,Pulses 1kg,Groceries,3,165.66,20,Cash,Cancelled
+ORD-2025-0424,23-12-2025,Priya Verma,Gaya,Bihar,Keyboard,Electronics,1,1133.87,0,Cash,Returned
+ORD-2025-0425,09-11-2025,Aarav Sharma,Chennai,Tamil Nadu,Cooking Oil 1L,Groceries,4,179.63,15,Credit Card,Cancelled
+ORD-2025-0426,14-08-2025,Sneha Patel,Chennai,Tamil Nadu,USB Drive,Electronics,1,479.69,20,UPI,Returned
+ORD-2025-0427,10-08-2025,Karan Mehta,Jodhpur,Rajasthan,Mixer Grinder,Home & Kitchen,2,2953.14,20,Cash,Delivered
+ORD-2025-0428,26-11-2025,Riya Jain,Hyderabad,Telangana,Wireless Mouse,Electronics,2,667.52,10,Cash,Delivered
+ORD-2025-0429,04-05-2025,Vikas Pandey,Lucknow,Uttar Pradesh,Tea 500g,Groceries,3,333.07,0,Credit Card,Returned
+ORD-2025-0430,10-02-2025,Ananya Mishra,Mumbai,Maharashtra,Cooking Oil 1L,Groceries,4,160.87,15,UPI,Cancelled
+ORD-2025-0431,12-09-2025,Aarav Sharma,Kolkata,West Bengal,Mixer Grinder,Home & Kitchen,1,2568.3,10,Net Banking,Returned
+ORD-2025-0432,18-09-2025,Ananya Mishra,Ballia,Uttar Pradesh,Headphones,Electronics,5,1660.32,20,Debit Card,Delivered
+ORD-2025-0433,19-06-2025,Ananya Mishra,Varanasi,Uttar Pradesh,T-Shirt,Clothing,5,558.18,15,Debit Card,Cancelled
+ORD-2025-0434,02-01-2025,Deepak Tiwari,Kanpur,Uttar Pradesh,Keyboard,Electronics,3,925.58,20,Debit Card,Returned
+ORD-2025-0435,24-01-2025,Isha Roy,Bengaluru,Karnataka,Mixer Grinder,Home & Kitchen,2,2963.79,20,Cash,Delivered
+ORD-2025-0436,03-03-2025,Isha Roy,Bhopal,Madhya Pradesh,Women's Kurta,Clothing,4,1109.62,0,Debit Card,Delivered
+ORD-2025-0437,19-08-2025,Rahul Singh,Pune,Maharashtra,Wireless Mouse,Electronics,4,702.3,15,Cash,Delivered
+ORD-2025-0438,27-10-2025,Isha Roy,Bengaluru,Karnataka,USB Drive,Electronics,4,645.44,0,Net Banking,Delivered
+ORD-2025-0439,03-12-2025,Vikas Pandey,Patna,Bihar,USB Drive,Electronics,5,584.19,5,Cash,Cancelled
+ORD-2025-0440,25-06-2025,Rahul Singh,Jodhpur,Rajasthan,Bedsheet,Home & Kitchen,3,1007.49,0,Cash,Returned
+ORD-2025-0441,31-12-2025,Neha Gupta,Bengaluru,Karnataka,Cookware Set,Home & Kitchen,5,2356.02,0,Net Banking,Delivered
+ORD-2025-0442,15-09-2025,Isha Roy,Gurugram,Haryana,Women's Kurta,Clothing,5,1310.52,5,UPI,Delivered
+ORD-2025-0443,12-12-2025,Deepak Tiwari,Hyderabad,Telangana,Pulses 1kg,Groceries,5,137.76,10,UPI,Returned
+ORD-2025-0444,16-03-2025,Amit Yadav,Kanpur,Uttar Pradesh,USB Drive,Electronics,1,596.52,0,Credit Card,Delivered
+ORD-2025-0445,20-12-2025,Aarav Sharma,Bhopal,Madhya Pradesh,Men's Shirt,Clothing,3,828.34,15,Debit Card,Cancelled
+ORD-2025-0446,02-05-2025,Amit Yadav,Kanpur,Uttar Pradesh,T-Shirt,Clothing,5,561.13,20,UPI,Cancelled
+ORD-2025-0447,10-10-2025,Neha Gupta,Mumbai,Maharashtra,Tea 500g,Groceries,1,239.27,5,Net Banking,Cancelled
+ORD-2025-0448,10-04-2025,Priya Verma,Jodhpur,Rajasthan,Water Bottle,Home & Kitchen,3,401.83,20,Credit Card,Delivered
+ORD-2025-0449,21-01-2025,Rahul Singh,Bengaluru,Karnataka,USB Drive,Electronics,4,521.23,5,Credit Card,Returned
+ORD-2025-0450,27-08-2025,Pooja Das,Bhopal,Madhya Pradesh,Headphones,Electronics,2,1555.16,5,UPI,Returned
+ORD-2025-0451,07-02-2025,Vikas Pandey,Indore,Madhya Pradesh,Tea 500g,Groceries,3,289.49,0,UPI,Returned
+ORD-2025-0452,17-02-2025,Karan Mehta,Gaya,Bihar,Pulses 1kg,Groceries,3,134.48,0,Debit Card,Delivered
+ORD-2025-0453,13-11-2025,Riya Jain,Gurugram,Haryana,Water Bottle,Home & Kitchen,5,405.46,15,UPI,Delivered
+ORD-2025-0454,25-11-2025,Aarav Sharma,Gurugram,Haryana,Cooking Oil 1L,Groceries,5,187.44,0,Debit Card,Cancelled
+ORD-2025-0455,04-10-2025,Riya Jain,Kanpur,Uttar Pradesh,Tea 500g,Groceries,3,240.42,15,Debit Card,Returned
+ORD-2025-0456,23-01-2025,Sneha Patel,Bengaluru,Karnataka,Pulses 1kg,Groceries,3,168.84,0,Net Banking,Delivered
+ORD-2025-0457,17-11-2025,Deepak Tiwari,Kanpur,Uttar Pradesh,Men's Shirt,Clothing,1,830.47,20,Credit Card,Cancelled
+ORD-2025-0458,28-11-2025,Aarav Sharma,Kanpur,Uttar Pradesh,T-Shirt,Clothing,1,554.59,0,Cash,Delivered
+ORD-2025-0459,28-01-2025,Priya Verma,Varanasi,Uttar Pradesh,Wireless Mouse,Electronics,2,733.18,15,Net Banking,Delivered
+ORD-2025-0460,19-08-2025,Rohit Kumar,Bhopal,Madhya Pradesh,Pulses 1kg,Groceries,4,145.23,0,UPI,Returned
+ORD-2025-0461,25-12-2025,Priya Verma,Ballia,Uttar Pradesh,Wireless Mouse,Electronics,1,633.88,15,Debit Card,Delivered
+ORD-2025-0462,15-07-2025,Ananya Mishra,Lucknow,Uttar Pradesh,Bedsheet,Home & Kitchen,4,1136.61,0,Credit Card,Returned
+ORD-2025-0463,07-10-2025,Amit Yadav,Jodhpur,Rajasthan,T-Shirt,Clothing,3,591.84,0,Debit Card,Delivered
+ORD-2025-0464,22-01-2025,Vikas Pandey,Hyderabad,Telangana,Men's Shirt,Clothing,1,944.36,10,Net Banking,Delivered
+ORD-2025-0465,19-04-2025,Rahul Singh,Indore,Madhya Pradesh,Jeans,Clothing,4,1865.98,15,Credit Card,Delivered
+ORD-2025-0466,28-02-2025,Riya Jain,Jodhpur,Rajasthan,Water Bottle,Home & Kitchen,2,432.85,15,UPI,Returned
+ORD-2025-0467,10-12-2025,Isha Roy,Kolkata,West Bengal,Headphones,Electronics,1,1687.93,0,Net Banking,Cancelled
+ORD-2025-0468,10-12-2025,Priya Verma,New Delhi,Delhi,Water Bottle,Home & Kitchen,2,353.12,15,Credit Card,Delivered
+ORD-2025-0469,12-11-2025,Pooja Das,Chennai,Tamil Nadu,Tea 500g,Groceries,3,305.96,0,Net Banking,Delivered
+ORD-2025-0470,03-01-2025,Isha Roy,New Delhi,Delhi,Cooking Oil 1L,Groceries,3,149.79,0,Cash,Delivered
+ORD-2025-0471,03-09-2025,Ananya Mishra,Gurugram,Haryana,Jeans,Clothing,4,1608.39,5,Net Banking,Delivered
+ORD-2025-0472,13-03-2025,Sanjay Kumar,Gaya,Bihar,Headphones,Electronics,5,1653.75,20,UPI,Delivered
+ORD-2025-0473,30-10-2025,Amit Yadav,Ballia,Uttar Pradesh,USB Drive,Electronics,2,641.96,15,Net Banking,Returned
+ORD-2025-0474,20-07-2025,Isha Roy,Chennai,Tamil Nadu,Jeans,Clothing,2,1858.04,15,Debit Card,Delivered
+ORD-2025-0475,06-07-2025,Riya Jain,Kolkata,West Bengal,USB Drive,Electronics,5,469.54,0,Net Banking,Delivered
+ORD-2025-0476,23-03-2025,Karan Mehta,Bengaluru,Karnataka,T-Shirt,Clothing,2,523.06,15,Credit Card,Cancelled
+ORD-2025-0477,07-09-2025,Neha Gupta,Gurugram,Haryana,Keyboard,Electronics,2,828.4,5,UPI,Delivered
+ORD-2025-0478,29-08-2025,Karan Mehta,Bengaluru,Karnataka,Bedsheet,Home & Kitchen,4,1157.38,0,Debit Card,Delivered
+ORD-2025-0479,24-10-2025,Karan Mehta,Bengaluru,Karnataka,Cookware Set,Home & Kitchen,5,2307.97,10,Cash,Delivered
+ORD-2025-0480,25-04-2025,Ananya Mishra,Lucknow,Uttar Pradesh,Bedsheet,Home & Kitchen,5,991.05,5,Cash,Returned
+ORD-2025-0481,26-03-2025,Amit Yadav,Ballia,Uttar Pradesh,T-Shirt,Clothing,2,437.61,20,Credit Card,Delivered
+ORD-2025-0482,05-11-2025,Deepak Tiwari,Gaya,Bihar,Jeans,Clothing,1,1729.14,10,Debit Card,Delivered
+ORD-2025-0483,18-04-2025,Aarav Sharma,Chennai,Tamil Nadu,Pulses 1kg,Groceries,5,131.43,10,Credit Card,Delivered
+ORD-2025-0484,19-11-2025,Rahul Singh,Patna,Bihar,Women's Kurta,Clothing,5,1035.6,15,UPI,Delivered
+ORD-2025-0485,03-11-2025,Isha Roy,Bhopal,Madhya Pradesh,T-Shirt,Clothing,5,535.51,20,Debit Card,Delivered
+ORD-2025-0486,04-09-2025,Pooja Das,Jaipur,Rajasthan,Pulses 1kg,Groceries,2,134.38,10,Credit Card,Returned
+ORD-2025-0487,18-12-2025,Pooja Das,Gaya,Bihar,Water Bottle,Home & Kitchen,3,467.96,15,UPI,Delivered
+ORD-2025-0488,25-02-2025,Karan Mehta,Mumbai,Maharashtra,Cooking Oil 1L,Groceries,1,147.33,15,Cash,Delivered
+ORD-2025-0489,11-11-2025,Vikas Pandey,Kanpur,Uttar Pradesh,T-Shirt,Clothing,5,430.97,15,UPI,Delivered
+ORD-2025-0490,14-12-2025,Riya Jain,Chennai,Tamil Nadu,Men's Shirt,Clothing,4,928.41,5,UPI,Returned
+ORD-2025-0491,15-07-2025,Sanjay Kumar,Pune,Maharashtra,T-Shirt,Clothing,3,527.03,20,Net Banking,Delivered
+ORD-2025-0492,02-09-2025,Amit Yadav,Pune,Maharashtra,Jeans,Clothing,2,1868.48,0,Net Banking,Returned
+ORD-2025-0493,03-01-2025,Vikas Pandey,Pune,Maharashtra,Water Bottle,Home & Kitchen,1,419.87,0,UPI,Cancelled
+ORD-2025-0494,05-07-2025,Pooja Das,Jaipur,Rajasthan,Bedsheet,Home & Kitchen,1,903.27,20,Debit Card,Delivered
+ORD-2025-0495,10-11-2025,Deepak Tiwari,Hyderabad,Telangana,Tea 500g,Groceries,3,335.2,10,Credit Card,Cancelled
+ORD-2025-0496,09-07-2025,Amit Yadav,Hyderabad,Telangana,Cooking Oil 1L,Groceries,5,167.08,5,Net Banking,Delivered
+ORD-2025-0497,28-04-2025,Priya Verma,Mumbai,Maharashtra,Men's Shirt,Clothing,4,1010.56,0,Credit Card,Returned
+ORD-2025-0498,24-03-2025,Deepak Tiwari,Mumbai,Maharashtra,Mixer Grinder,Home & Kitchen,4,3442.85,0,UPI,Delivered
+ORD-2025-0499,02-02-2025,Pooja Das,Chennai,Tamil Nadu,Rice 5kg,Groceries,3,417.43,0,UPI,Cancelled
+ORD-2025-0500,31-03-2025,Riya Jain,Mumbai,Maharashtra,Mixer Grinder,Home & Kitchen,4,2909.55,0,,Delivered
